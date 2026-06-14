@@ -1,0 +1,163 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    
+}
+
+.main_page img{
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+
+
+ #middle-box{
+    position: absolute;
+    top: 10%;
+    left: 35%;
+    height: 500px;
+    width: 400px;
+    background-color: rgba(8 , 15 , 40, 0.45);
+    backdrop-filter: blur(8px);
+    border-radius: 20px; 
+    box-shadow: 
+    0 0 8px #310672,
+    0 0 15px #310672,
+    0 0 30px #310672,
+    0 0 60px rgba(49,6,114,0.7);
+}
+
+#middle-box img{
+    width: 80px;
+    height: 80px;
+    position: absolute;
+    top: 15px;
+    left: 158px;
+    border-radius: 50%;
+    box-shadow: 
+    0 0 10px #310672,
+    0 0 60px rgba(51, 5, 119, 0.7);
+    
+}
+
+#middle-box h2{
+     font-family: 'Poppins', sans-serif;
+     color: white;
+     position: absolute;
+     top: 105px;
+     left: 98px;
+} 
+
+.email-box{
+    width: 320px;
+    height: 50px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+     display: flex;
+    align-items: center;
+    position: absolute;
+    top: 170px;
+    left: 40px;
+}
+
+.email-box i{
+    color: #0af;
+    font-size: 18px;
+    margin-right: 10px;
+    padding-left: 5px;
+}
+
+.email-box input{
+     flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+.password-box{
+    width: 320px;
+    height: 50px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+     display: flex;
+    align-items: center;
+    position: absolute;
+    top: 230px;
+    left: 40px;
+}
+
+
+.password-box i{
+    color: #0af;
+    font-size: 18px;
+    margin-right: 10px;
+    padding-left: 5px;
+}
+
+.password-box input{
+     flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+#forget-password-text{
+    color: gray;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    text-decoration: underline;
+    position: absolute;
+    top: 300px;
+    left: 135px;
+}
+
+
+.main_page button{
+    width: 80%;
+    height: 50px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 15px;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    background: linear-gradient(
+        90deg,
+        #310672,
+        #5b11c9,
+        #7d2cff);
+    box-shadow:
+    0 0 10px rgba(125,44,255,0.4),
+    0 0 20px rgba(125,44,255,0.3);
+    transition: all 0.3s ease;
+    position: absolute;
+    top: 350px;
+    left: 40px;
+}
+
+.main_page p{
+    color: white;
+    position: absolute;
+    top: 460px;
+    left: 75px;
+
+}   
